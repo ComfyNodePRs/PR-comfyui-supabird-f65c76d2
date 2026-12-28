@@ -1,0 +1,21 @@
+[project]
+name = "supabird"
+version = "1.0.0"
+description = "Send a generated image or video to SupaBird as a draft, or schedule it to X, LinkedIn, Threads, Bluesky, Instagram and TikTok."
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+# torch, numpy, Pillow and av come with ComfyUI.
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+# Change if the repository gets another name or owner.
+Repository = "https://github.com/Farid18baku/comfyui-supabird"
+Documentation = "https://github.com/Farid18baku/comfyui-supabird#readme"
+
+[tool.comfy]
+PublisherId = "supabird"
+DisplayName = "SupaBird"
+Icon = "https://raw.githubusercontent.com/Farid18baku/comfyui-supabird/main/icon.png"
+Banner = "https://raw.githubusercontent.com/Farid18baku/comfyui-supabird/main/banner.png"
