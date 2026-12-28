@@ -1,6 +1,6 @@
 # SupaBird for ComfyUI
 
-Two nodes that send what you generate to [SupaBird](https://supabird.io): upload the image or video with a caption, then save it as a draft or schedule it to X, LinkedIn, Threads, Bluesky, Instagram or TikTok.
+Two nodes that send what you generate to [SupaBird](https://supabird.io): upload the image or video with a caption, then save it as a draft or schedule it to X, LinkedIn, Threads, Bluesky, Instagram, TikTok or a Facebook Page.
 
 SupaBird is a paid app with a free trial; there is no free plan. You need a SupaBird account and an API key.
 
@@ -37,7 +37,7 @@ Connect an `image`, a `video`, or both, and write a caption.
 | Input | What it does |
 | --- | --- |
 | `mode` | `save as draft` (default), `schedule: next free slot` or `schedule: at scheduled_time` (see Turn on scheduling) |
-| `x`, `linkedin`, `threads`, `bluesky`, `instagram`, `tiktok` | The networks. Only X is on by default |
+| `x`, `linkedin`, `threads`, `bluesky`, `instagram`, `tiktok`, `facebook` | The networks. Only X is on by default |
 | `social_set` | Name, id or handle of the social set. Empty: your default set |
 | `scheduled_time` | `YYYY-MM-DD HH:MM`, local time of the computer running ComfyUI (or add an offset, like `+02:00`) |
 | `on_duplicate` | `skip` (default) or `send again`, see below |

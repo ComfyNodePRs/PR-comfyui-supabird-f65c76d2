@@ -1,7 +1,7 @@
 [project]
 name = "supabird"
 version = "1.0.0"
-description = "Send a generated image or video to SupaBird as a draft, or schedule it to X, LinkedIn, Threads, Bluesky, Instagram and TikTok."
+description = "Send a generated image or video to SupaBird as a draft, or schedule it to X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages."
 license = { file = "LICENSE" }
 readme = "README.md"
 requires-python = ">=3.10"
